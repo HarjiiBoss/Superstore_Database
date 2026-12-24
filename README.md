@@ -13,7 +13,7 @@ An end-to-end data analytics project built on a Canadian retail superstore datas
 > All findings are derived directly from the dataset without assumptions beyond the query results.
 
 - 📉 Revenue fell from its **2009 peak of $4.21M** to **$3.44M** in 2011 and recovered to **$3.72M** in 2012, still **$489K** below the peak.
-- 🪑 Furniture has the lowest profit margin (**2.3%**), the highest share of loss-making lines (**53.5%**) and the largest total loss (**−$436K**) of the three categories. Its return rate (**10.9%** of orders) is only slightly above Technology's (**10.5%**) and Office Supplies' (**10.1%**).
+- 🪑 Furniture made **$117K** profit on **$5.18M** in sales, the lowest margin of the three categories (**2.3%**). It also has the highest share of loss-making lines (**53.5%**), and those lines add up to **−$436K**, more than in either other category. Its return rate (**10.9%** of orders) is only slightly above Technology's (**10.5%**) and Office Supplies' (**10.1%**).
 - 💸 Discounted order lines earn less on average, but only 5 order lines carry a discount above 10%, too few to fix a discount threshold.
 - ⚠️ **50.8%** of all order lines generate negative profit, representing the largest operational concern identified.
 - 🌎 Northwest Territories achieves the strongest regional profit margin (**12.57%**) despite relatively modest sales.
@@ -203,6 +203,11 @@ GitHub: **[@HarjiiBoss](https://github.com/HarjiiBoss)**
 ---
 
 ## 📝 Corrections
+
+**24 December 2026**
+
+- **Furniture's losses:** "the largest total loss (−$436K)" now says that −$436K is the sum of Furniture's loss-making order lines only. The category as a whole made $117K profit. The figures have not changed. Corrected here and on the project page.
+- **Returns on the project page:** two mentions of Furniture's "high" returns removed, in line with the correction of 29 October 2026.
 
 **29 October 2026**
 
